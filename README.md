@@ -8,16 +8,7 @@
 <h3 align="left">İletişim</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/enesbilalolgun/" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" />
-  </a>
-  <a href="https://instagram.com/enes_olgn0" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="28" width="36" />
-  </a>
-  &nbsp;·&nbsp;
-  <a href="https://enesbilalolgun.com.tr" target="_blank" rel="noreferrer">enesbilalolgun.com.tr</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:enesbilalolgun0@gmail.com">enesbilalolgun0@gmail.com</a>
+  <a href="https://www.linkedin.com/in/enesbilalolgun/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://enesbilalolgun.com.tr"><img src="https://img.shields.io/badge/Portfolyo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolyo" /></a>&nbsp;<a href="mailto:enesbilalolgun0@gmail.com"><img src="https://img.shields.io/badge/E--posta-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" /></a>&nbsp;<a href="https://instagram.com/enes_olgn0"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <h3 align="left">Çalıştığım Diller ve Araçlar</h3>
